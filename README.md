@@ -5,7 +5,7 @@ small set of plain text files. Your AI tool reads them and plays the roles: a
 Guide that sets the system up with you, and one contact you talk to whenever
 you want something done.
 
-This is the system used by David Noff, author of *Still Employed*. He built it
+This is the system used by David Noff, author of [*Still Employed*](https://stillemployedbook.com). He built it
 up over months of running it at work, at home and in a small publishing company.
 
 > **AI tools:** read [`AGENTS.md`](AGENTS.md) first and follow it.
@@ -15,6 +15,11 @@ up over months of running it at work, at home and in a small publishing company.
 This repository is the tool. The book is the way of thinking behind it.
 *Still Employed* explains how to think about this system, how to use it well,
 and what you can use it for. The files make much more sense after you read it.
+
+**Get the book:** [Amazon](https://www.amazon.com/dp/B0HVPV46KY) (Kindle and
+paperback), also on [Amazon.ca](https://www.amazon.ca/dp/B0HVPV46KY) and
+[Amazon.co.uk](https://www.amazon.co.uk/dp/B0HVPV46KY). More at
+[stillemployedbook.com](https://stillemployedbook.com).
 
 ## A word about safety
 
